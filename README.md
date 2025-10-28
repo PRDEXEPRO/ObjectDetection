@@ -1,4 +1,4 @@
-# Gelişmiş Nesne Algılama Programı (ObjScanner2)
+# Gelişmiş Nesne Algılama Programı (ObjectDetection)
 
 OpenCV tabanlı C# Windows Forms uygulaması ile geliştirilmiş gelişmiş nesne algılama ve takip programı.
 
@@ -87,7 +87,7 @@ ObjScanner2/
 │   └── SettingsForm.cs         # Ayarlar formu
 ├── MainForm.cs                 # Ana form
 ├── Program.cs                  # Uygulama giriş noktası
-└── ObjScanner2.csproj          # Proje dosyası
+└── ObjScanner.csproj          # Proje dosyası
 ```
 
 ## 🔧 Geliştirme
