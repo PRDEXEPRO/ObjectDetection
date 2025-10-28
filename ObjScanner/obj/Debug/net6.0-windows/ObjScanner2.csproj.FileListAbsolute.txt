@@ -1,0 +1,5 @@
+C:\Users\YUSUF BERAT\OneDrive\Masaüstü\ObjScanner2\ObjScanner2\obj\Debug\net6.0-windows\ObjScanner2.csproj.AssemblyReference.cache
+C:\Users\YUSUF BERAT\OneDrive\Masaüstü\ObjScanner2\ObjScanner2\obj\Debug\net6.0-windows\ObjScanner2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\YUSUF BERAT\OneDrive\Masaüstü\ObjScanner2\ObjScanner2\obj\Debug\net6.0-windows\ObjScanner2.AssemblyInfoInputs.cache
+C:\Users\YUSUF BERAT\OneDrive\Masaüstü\ObjScanner2\ObjScanner2\obj\Debug\net6.0-windows\ObjScanner2.AssemblyInfo.cs
+C:\Users\YUSUF BERAT\OneDrive\Masaüstü\ObjScanner2\ObjScanner2\obj\Debug\net6.0-windows\ObjScanner2.csproj.CoreCompileInputs.cache
